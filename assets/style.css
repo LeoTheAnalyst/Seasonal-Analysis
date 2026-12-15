@@ -11,5 +11,5 @@ main{padding:46px 0 70px}.grid{display:grid;grid-template-columns:repeat(3,1fr);
 .list{padding-left:20px;color:#465365}.list li{margin:8px 0}.notice{background:var(--blue2);border:1px solid #d5e0ff;border-radius:16px;padding:18px 20px;color:#35476f}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .legal{max-width:850px;margin:auto}.legal h1{font-size:42px;max-width:none}.legal h2{font-size:22px;margin:32px 0 8px}.meta{font-size:13px;color:var(--muted);margin-top:8px}
-.placeholder{color:#934b12;background:#fff5e8;border:1px solid #f4d6b3;border-radius:7px;padding:2px 7px}
+.contact-email{color:var(--blue);font-weight:600}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.nav{padding:15px 0;align-items:flex-start;flex-direction:column}nav{gap:14px;flex-wrap:wrap}.hero{padding:50px 0 40px}.lead{font-size:17px}.legal h1{font-size:34px}}
