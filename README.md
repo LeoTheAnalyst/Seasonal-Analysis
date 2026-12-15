@@ -1,4 +1,4 @@
-# Tree Lights Market Research
+# Seasonal Analysis – Market Research
 
 Independent research project focused on keyword demand, search seasonality, and market signals for outdoor decorative lighting products.
 
